@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include layout ="@layout/header_bounce_stats"/>
+
+    <!--2d ball physics canvas view  -->
+    <com.example.bounce2d.BounceCanvasView
+        android:id="@+id/bounceCanvas"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:background="#020617"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <EditText
+            android:id="@+id/editPlayerName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:hint="Enter player name (e.g. Bouncer)"
+            android:inputType="textPersonName"
+            android:textSize="14sp" />
+
+        <!-- Movement controls (Roll Left / Right & Bounce) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:orientation="horizontal"
+    </LinearLayout>
+
+
+
+
+</LinearLayout>

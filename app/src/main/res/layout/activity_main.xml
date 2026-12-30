@@ -36,7 +36,77 @@
             android:orientation="horizontal"
             android:weightSum="3">
 
+            <Button
+                android:id="@+id/btnRollLeft"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="#0284C7"
+                android:text="Roll Left <"/>
+
+            <Button
+                android:id="@+id/btnBounceJump"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="#2563EB"
+                android:text="Bounce Jump"
+                android:textStyle="bold"/>
+
+            <Button
+                android:id="@+id/btnRollRight"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:backgroundTint="#0284C7"
+                android:text="Roll right >" />
+
         </LinearLayout>
+
+        <!--save record & navigation Row-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <Button
+                android:id="@+id/btnSaveRun"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="#D97706"
+                android:text="Save run Record"/>
+
+            <Button
+                android:id="@+id/btnOpenLeaderboard"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:backgroundTint="#7C3AED"
+                android:text="Hall of Fame" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:text="Bounce Event Log History:"
+            android:textSize="14sp"
+            android:textStyle="bold"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvBounceLog"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+
     </LinearLayout>
 
 
